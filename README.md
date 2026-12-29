@@ -172,6 +172,8 @@ A list of IP addresses from all sources combined into one file.
 - TOR: https://github.com/SecOps-Institute/Tor-IP-Addresses
 - Spamhaus: https://github.com/SecOps-Institute/SpamhausIPLists
 - Alibaba, Telegram and others: https://github.com/im-sm/Mikrotik-IP-List
+- TOR (exits and relays): https://github.com/internetdata/tor-ip-database
+- Privacy relays and web gateways: https://github.com/internetdata/relay-ip-database
 
 
 ## Author
